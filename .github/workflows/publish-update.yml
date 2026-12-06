@@ -29,7 +29,9 @@ jobs:
           apk="FamilyLedger-$TAG.apk"
           base="https://github.com/$GITHUB_REPOSITORY/releases/download"
           url="$base/$TAG/$apk"
-          curl -fsSL --retry 5 --retry-all-errors "$url" -o "$apk"
+          source=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '[.assets[] | select(.name | endswith(".apk")) | .url] | first')
+          [[ "$source" == "$base/$TAG/"* ]]
+          curl -fsSL --retry 5 --retry-all-errors "$source" -o "$apk"
           android=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
           "$android" verify --print-certs "$apk" > signer.txt
           grep -Fx 'Signer #1 certificate SHA-256 digest: 3989c9e0d9588763e3cefb07fed0d76fc5f0a3837a881d5b7d460c232d97ecf1' signer.txt
@@ -40,6 +42,8 @@ jobs:
           [[ "$minSdk" == 24 ]]
           sha=$(sha256sum "$apk" | cut -d' ' -f1)
           bytes=$(stat -c %s "$apk")
+          if [[ "$source" != "$url" ]]; then gh release upload "$TAG" "$apk" -R "$GITHUB_REPOSITORY" --clobber; fi
+          curl -fsSL --retry 5 --retry-all-errors "$url" | cmp "$apk" -
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json body --jq .body > notes.txt
           jq -n --arg ver "$version" --argjson code "$code" --arg url "$url" --arg sha "$sha" --argjson size "$bytes" --arg date "$(date -u +%F)" --rawfile notes notes.txt '{stable:true,qaApproved:true,updateCompatible:true,packageId:"com.example",versionName:$ver,versionCode:$code,apkUrl:$url,sha256:$sha,apkSize:$size,minSdk:24,releaseDate:$date,releaseNotes:$notes}' > update.json
           if gh release view latest -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
