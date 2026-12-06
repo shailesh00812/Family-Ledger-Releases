@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "stable": true,
+  "qaApproved": true,
+  "updateCompatible": true,
+  "packageId": "com.example",
+  "minSdk": 24,
+  "versionCode": 313,
+  "versionName": "5.1.2",
+  "apkSize": 81881805,
+  "apkUrl": "",
+  "gofileShareUrl": "https://gofile.io/d/LuWXi2sn",
+  "fileName": "FamilyLedger_1226_v5.1.2_b313.apk",
+  "sha256": "8e5e309d394712ca0f2dfa446f75685bd7635112f84df2bd229868b8f69ab5a3",
+  "releaseDate": "2026-12-06T19:31:43Z",
+  "releaseNotes": "APK downloads keep running when you leave the update screen. Resume supported direct downloads or reopen Family Ledger to install a previously verified APK. Check updates any time in Settings.",
+  "bugFixes": "GoFile free links open in the browser. Direct auto-download requires a supported direct file URL."
+}
