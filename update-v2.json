@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 313,
-  "versionName": "5.1.2",
-  "apkSize": 81881805,
+  "versionCode": 320,
+  "versionName": "5.1.3",
+  "apkSize": 81898185,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/LuWXi2sn",
-  "fileName": "FamilyLedger_1226_v5.1.2_b313.apk",
-  "sha256": "8e5e309d394712ca0f2dfa446f75685bd7635112f84df2bd229868b8f69ab5a3",
-  "releaseDate": "2026-12-06T19:31:43Z",
-  "releaseNotes": "APK downloads keep running when you leave the update screen. Resume supported direct downloads or reopen Family Ledger to install a previously verified APK. Check updates any time in Settings.",
-  "bugFixes": "GoFile free links open in the browser. Direct auto-download requires a supported direct file URL."
+  "gofileShareUrl": "https://gofile.io/d/Qk3YcACp",
+  "fileName": "FamilyLedger_1226_v5.1.3_b320.apk",
+  "sha256": "5bfa4c4f2c9fdc5f1e26e7da532152e75ca1b7d54a07b1f47a33f400f27471b5",
+  "releaseDate": "2026-12-06T20:32:39Z",
+  "releaseNotes": "Recurring payments can only be approved once due. Keep Editing keeps your expense draft open. Home hides upward percentage comparisons and the manual Accounts shortcut. Ledger AI can answer common spending queries from the device without Gemini, and the composer stays above the keyboard.",
+  "bugFixes": "Reduced repeated Home spending calculations. Prevented posting future recurring installments today; older ledger records and due dates are not rewritten."
 }
