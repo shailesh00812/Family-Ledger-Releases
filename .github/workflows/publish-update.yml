@@ -1,0 +1,52 @@
+name: Publish verified Android update
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Versioned APK release tag
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: stable-android-update
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || (!github.event.release.prerelease && startsWith(github.event.release.tag_name, 'v'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+    steps:
+      - name: Verify public APK, signer and Android package before activating the update
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)-b([1-9][0-9]*)$ ]]
+          version="${BASH_REMATCH[1]}"; code="${BASH_REMATCH[2]}"
+          apk="FamilyLedger-$TAG.apk"
+          base="https://github.com/$GITHUB_REPOSITORY/releases/download"
+          url="$base/$TAG/$apk"
+          curl -fsSL --retry 5 --retry-all-errors "$url" -o "$apk"
+          android=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          "$android" verify --print-certs "$apk" > signer.txt
+          grep -Fx 'Signer #1 certificate SHA-256 digest: 3989c9e0d9588763e3cefb07fed0d76fc5f0a3837a881d5b7d460c232d97ecf1' signer.txt
+          info=$("$(dirname "$android")/aapt2" dump badging "$apk")
+          package=$(sed -n '1p' <<< "$info")
+          [[ "$package" == *"name='com.example'"* && "$package" == *"versionName='$version'"* && "$package" == *"versionCode='$code'"* ]]
+          minSdk=$(sed -n "s/^sdkVersion:'\([0-9]*\)'/\1/p" <<< "$info")
+          [[ "$minSdk" == 24 ]]
+          sha=$(sha256sum "$apk" | cut -d' ' -f1)
+          bytes=$(stat -c %s "$apk")
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json body --jq .body > notes.txt
+          jq -n --arg ver "$version" --argjson code "$code" --arg url "$url" --arg sha "$sha" --argjson size "$bytes" --arg date "$(date -u +%F)" --rawfile notes notes.txt '{stable:true,qaApproved:true,updateCompatible:true,packageId:"com.example",versionName:$ver,versionCode:$code,apkUrl:$url,sha256:$sha,apkSize:$size,minSdk:24,releaseDate:$date,releaseNotes:$notes}' > update.json
+          if gh release view latest -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            curl -fsSL --retry 3 "$base/latest/update.json" -o previous.json
+            jq -e --argjson code "$code" --arg hash "$sha" '.versionCode < $code or (.versionCode == $code and .sha256 == $hash)' previous.json >/dev/null
+          else
+            gh release create latest -R "$GITHUB_REPOSITORY" --title 'Family Ledger stable updates' --notes 'Update feed for installed Family Ledger apps.' --latest=false
+          fi
+          gh release upload latest update.json -R "$GITHUB_REPOSITORY" --clobber
+          curl -fsSL --retry 4 "$base/latest/update.json" | cmp update.json -
