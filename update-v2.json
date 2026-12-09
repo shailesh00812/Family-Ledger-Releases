@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 322,
-  "versionName": "5.1.5",
-  "apkSize": 81898185,
+  "versionCode": 328,
+  "versionName": "5.2.0",
+  "apkSize": 81930957,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/6GkH3vle",
-  "fileName": "FamilyLedger_1226_v5.1.5_b322.apk",
-  "sha256": "0b94e91a7a36321d6d34c7d81b2a6507d69abe5ad1ef37a516f8e1465e329bb3",
-  "releaseDate": "2026-12-07T16:33:53Z",
-  "releaseNotes": "The color selected in App Appearance now carries across Home, Ledger, Family, Insights, and Settings. Group and savings cards, navigation, and controls match the selected palette in light and dark mode.",
-  "bugFixes": "Replaced fixed green accents on main app screens with the active palette. Financial warning and transaction colors remain distinct. Ledger data and saved preferences stay unchanged."
+  "gofileShareUrl": "https://gofile.io/d/brJOojTk",
+  "fileName": "FamilyLedger_1226_v5.2.0_b328.apk",
+  "sha256": "1defc08df3e34c7f0638cb44494f1ebe69cb4ae6bcf429d863f59044f9380b2f",
+  "releaseDate": "2026-12-09T21:55:21Z",
+  "releaseNotes": "# Family Ledger 5.2.0\n\n- Home shows the selected group’s name.\n- Project groups show all-time spending and a separate budget for jobs such as Wardrobe; month filters still control the breakdown.\n- Trip groups can track contributions, pool-paid expenses, member splits, and settlements separately so money movements are not counted twice.\n- Existing groups stay Monthly unless changed. No ledger data migration or reinstall is needed.",
+  "bugFixes": "- Fixed the dashboard showing the app name instead of the selected group.\n- Fixed month filters hiding earlier Project expenses from the main total.\n- Separated project budgets, shared cash, member debts, and spending calculations."
 }
