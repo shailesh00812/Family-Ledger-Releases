@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 328,
-  "versionName": "5.2.0",
-  "apkSize": 81930957,
+  "versionCode": 334,
+  "versionName": "5.3.0",
+  "apkSize": 82209509,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/brJOojTk",
-  "fileName": "FamilyLedger_1226_v5.2.0_b328.apk",
-  "sha256": "1defc08df3e34c7f0638cb44494f1ebe69cb4ae6bcf429d863f59044f9380b2f",
-  "releaseDate": "2026-12-09T21:55:21Z",
-  "releaseNotes": "# Family Ledger 5.2.0\n\n- Home shows the selected group’s name.\n- Project groups show all-time spending and a separate budget for jobs such as Wardrobe; month filters still control the breakdown.\n- Trip groups can track contributions, pool-paid expenses, member splits, and settlements separately so money movements are not counted twice.\n- Existing groups stay Monthly unless changed. No ledger data migration or reinstall is needed.",
-  "bugFixes": "- Fixed the dashboard showing the app name instead of the selected group.\n- Fixed month filters hiding earlier Project expenses from the main total.\n- Separated project budgets, shared cash, member debts, and spending calculations."
+  "gofileShareUrl": "https://gofile.io/d/L77Mu7cT",
+  "fileName": "FamilyLedger_1226_v5.3.0_b334.apk",
+  "sha256": "2f3eaaff48106b1bcb54c2e2c261a8e8592f88e77858a205a3d0968c84862623",
+  "releaseDate": "2026-12-10T17:54:21Z",
+  "releaseNotes": "# Family Ledger 5.3.0\n\n- Splitwise groups now have a dedicated dashboard with all-time spending, project budget, balances, settlement history, and monthly charts.\n- Add or edit a project expense with multiple payers and Equal, Exact, Percentage, or Shares splits.\n- Record and edit partial or full settlements without changing what the project has spent. No bank transfer is initiated.\n- Share a web invite that can open Family Ledger or offer its latest APK and your pairing code.\n- Existing project records, Personal, and Family Monthly are preserved. Install over the existing app, and update all devices before recording project settlements.\n",
+  "bugFixes": "- Calculate splits to the smallest currency unit and keep balances separate per project and currency.\n- Recheck outstanding balances at save and prevent duplicate project settlement records.\n- Reconcile monthly category and daily totals without counting settlements or fund top-ups.\n- Show the current GoFile download when invite recipients don’t have the app.\n"
 }
