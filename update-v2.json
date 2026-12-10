@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 334,
-  "versionName": "5.3.0",
-  "apkSize": 82209509,
+  "versionCode": 338,
+  "versionName": "5.3.1",
+  "apkSize": 82242273,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/L77Mu7cT",
-  "fileName": "FamilyLedger_1226_v5.3.0_b334.apk",
-  "sha256": "2f3eaaff48106b1bcb54c2e2c261a8e8592f88e77858a205a3d0968c84862623",
-  "releaseDate": "2026-12-10T17:54:21Z",
-  "releaseNotes": "# Family Ledger 5.3.0\n\n- Splitwise groups now have a dedicated dashboard with all-time spending, project budget, balances, settlement history, and monthly charts.\n- Add or edit a project expense with multiple payers and Equal, Exact, Percentage, or Shares splits.\n- Record and edit partial or full settlements without changing what the project has spent. No bank transfer is initiated.\n- Share a web invite that can open Family Ledger or offer its latest APK and your pairing code.\n- Existing project records, Personal, and Family Monthly are preserved. Install over the existing app, and update all devices before recording project settlements.\n",
-  "bugFixes": "- Calculate splits to the smallest currency unit and keep balances separate per project and currency.\n- Recheck outstanding balances at save and prevent duplicate project settlement records.\n- Reconcile monthly category and daily totals without counting settlements or fund top-ups.\n- Show the current GoFile download when invite recipients don’t have the app.\n"
+  "gofileShareUrl": "https://gofile.io/d/puOMENK6",
+  "fileName": "FamilyLedger_1226_v5.3.1_b338.apk",
+  "sha256": "7b9a00c26ebc24b50db0c5506a17d4ac5943e3b22f32610862fab40867962d82",
+  "releaseDate": "2026-12-10T19:59:17Z",
+  "releaseNotes": "# Family Ledger 5.3.1\n\n- Splitwise projects open with all-time spending, a personalized budget label, and a filter to switch months.\n- See what each member actually paid, switch to daily spending, and open the last ten expenses or the full project ledger.\n- Add expenses from the side button with a refreshed form and searchable category picker.\n- Splitwise balances and settlements stay in their project. Project screens follow your Family Ledger theme.\n",
+  "bugFixes": "- Moved reminder and inbox loading off the startup UI thread.\n- Stopped showing project debts and settlement history in Family group management.\n- Kept Personal and Monthly Family forms and stored records unchanged.\n"
 }
