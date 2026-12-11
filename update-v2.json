@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 338,
-  "versionName": "5.3.1",
-  "apkSize": 82242273,
+  "versionCode": 344,
+  "versionName": "5.3.2",
+  "apkSize": 82291425,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/puOMENK6",
-  "fileName": "FamilyLedger_1226_v5.3.1_b338.apk",
-  "sha256": "7b9a00c26ebc24b50db0c5506a17d4ac5943e3b22f32610862fab40867962d82",
-  "releaseDate": "2026-12-10T19:59:17Z",
-  "releaseNotes": "# Family Ledger 5.3.1\n\n- Splitwise projects open with all-time spending, a personalized budget label, and a filter to switch months.\n- See what each member actually paid, switch to daily spending, and open the last ten expenses or the full project ledger.\n- Add expenses from the side button with a refreshed form and searchable category picker.\n- Splitwise balances and settlements stay in their project. Project screens follow your Family Ledger theme.\n",
-  "bugFixes": "- Moved reminder and inbox loading off the startup UI thread.\n- Stopped showing project debts and settlement history in Family group management.\n- Kept Personal and Monthly Family forms and stored records unchanged.\n"
+  "gofileShareUrl": "https://gofile.io/d/Yd75yqF8",
+  "fileName": "FamilyLedger_1226_v5.3.2_b344.apk",
+  "sha256": "4507e6062a1eb2620b1d0a3de1bbe20331600fe7f5124c02f6c907548cab6ecf",
+  "releaseDate": "2026-12-11T07:04:24Z",
+  "releaseNotes": "# Family Ledger 5.3.2\n\n- Filter the Ledger by payer or use Paid by me, and change the category of multiple editable expenses at once.\n- Daily project charts show the amount above every bar, without a tap.\n- Project entries show the description, amount, date and payer in a cleaner row. After saving, View expense opens that entry.\n- Normal app launches no longer reopen an already-handled group invite.\n",
+  "bugFixes": "- Clear completed invite codes from local pending state.\n- Ignore old invite intents replayed by Android on restored tasks.\n"
 }
