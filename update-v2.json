@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 354,
-  "versionName": "5.3.3",
-  "apkSize": 82406113,
+  "versionCode": 356,
+  "versionName": "5.4.0",
+  "releaseDate": "2026-12-18T17:06:35Z",
+  "apkSize": 82481335,
+  "fileName": "FamilyLedger_1226_v5.4.0_b356.apk",
+  "gofileShareUrl": "https://gofile.io/d/MkRuvHsk",
+  "sha256": "75da85896c4c6274bf0dfe3163553c2569027f8a477ccff4946a002a7ee85497",
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/5A1RySkv",
-  "fileName": "FamilyLedger_1226_v5.3.3_b354.apk",
-  "sha256": "d2760005603db19347558ff72fa6d4d0bde5409d754091578c9cd839e9031a86",
-  "releaseDate": "2026-12-18T15:34:56Z",
-  "releaseNotes": "# Family Ledger 5.3.3\n\n- Ledger Activity shows new entries, edits with before-and-after values, deletions, and restores recorded by this version. Earlier changes are not recreated.\n- Insights Reports adds filters and lets you save or share PDF, JPG, and TXT reports.\n- Existing Home and Group dashboards, charts, and themes are unchanged.\n",
-  "bugFixes": "- Kept existing Personal, Group, and Splitwise expense-save permissions compatible, including older installs.\n- No data migration or reinstall is required; install this signed update over the existing app.\n"
+  "releaseNotes": "# Family Ledger 5.4.0\n\n- Share a one-page JPG summary, a detailed PDF statement or a formatted WhatsApp message. Download TXT for the full text ledger.\n- Insights opens on the active ledger. Personal and group views follow Home dates. Projects start with the whole project.\n- Switch ledgers from Insights and filter reports by date, category, payer, type and payment method.\n",
+  "bugFixes": "- Personal Home now shows Your Expenses.\n- Month, member and project charts stay in place when tapped. Use Previous and Next for additional entries.\n- Split payer totals and group fund spending are shown separately. Large ledgers fit one JPG.\n- Install over the existing app to keep your data.\n"
 }
