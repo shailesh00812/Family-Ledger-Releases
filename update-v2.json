@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 344,
-  "versionName": "5.3.2",
-  "apkSize": 82291425,
+  "versionCode": 354,
+  "versionName": "5.3.3",
+  "apkSize": 82406113,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/Yd75yqF8",
-  "fileName": "FamilyLedger_1226_v5.3.2_b344.apk",
-  "sha256": "4507e6062a1eb2620b1d0a3de1bbe20331600fe7f5124c02f6c907548cab6ecf",
-  "releaseDate": "2026-12-11T07:04:24Z",
-  "releaseNotes": "# Family Ledger 5.3.2\n\n- Filter the Ledger by payer or use Paid by me, and change the category of multiple editable expenses at once.\n- Daily project charts show the amount above every bar, without a tap.\n- Project entries show the description, amount, date and payer in a cleaner row. After saving, View expense opens that entry.\n- Normal app launches no longer reopen an already-handled group invite.\n",
-  "bugFixes": "- Clear completed invite codes from local pending state.\n- Ignore old invite intents replayed by Android on restored tasks.\n"
+  "gofileShareUrl": "https://gofile.io/d/5A1RySkv",
+  "fileName": "FamilyLedger_1226_v5.3.3_b354.apk",
+  "sha256": "d2760005603db19347558ff72fa6d4d0bde5409d754091578c9cd839e9031a86",
+  "releaseDate": "2026-12-18T15:34:56Z",
+  "releaseNotes": "# Family Ledger 5.3.3\n\n- Ledger Activity shows new entries, edits with before-and-after values, deletions, and restores recorded by this version. Earlier changes are not recreated.\n- Insights Reports adds filters and lets you save or share PDF, JPG, and TXT reports.\n- Existing Home and Group dashboards, charts, and themes are unchanged.\n",
+  "bugFixes": "- Kept existing Personal, Group, and Splitwise expense-save permissions compatible, including older installs.\n- No data migration or reinstall is required; install this signed update over the existing app.\n"
 }
