@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 356,
-  "versionName": "5.4.0",
-  "releaseDate": "2026-12-18T17:06:35Z",
-  "apkSize": 82481335,
-  "fileName": "FamilyLedger_1226_v5.4.0_b356.apk",
-  "gofileShareUrl": "https://gofile.io/d/MkRuvHsk",
-  "sha256": "75da85896c4c6274bf0dfe3163553c2569027f8a477ccff4946a002a7ee85497",
+  "versionCode": 364,
+  "versionName": "5.4.1",
+  "apkSize": 82530487,
   "apkUrl": "",
-  "releaseNotes": "# Family Ledger 5.4.0\n\n- Share a one-page JPG summary, a detailed PDF statement or a formatted WhatsApp message. Download TXT for the full text ledger.\n- Insights opens on the active ledger. Personal and group views follow Home dates. Projects start with the whole project.\n- Switch ledgers from Insights and filter reports by date, category, payer, type and payment method.\n",
-  "bugFixes": "- Personal Home now shows Your Expenses.\n- Month, member and project charts stay in place when tapped. Use Previous and Next for additional entries.\n- Split payer totals and group fund spending are shown separately. Large ledgers fit one JPG.\n- Install over the existing app to keep your data.\n"
+  "gofileShareUrl": "https://gofile.io/d/bm2GDXaK",
+  "fileName": "FamilyLedger_1226_v5.4.1_b364.apk",
+  "sha256": "99388b389c18b688932d4415411c5e2ca96d80e4b475cb10ee925389c6a2c750",
+  "releaseDate": "2026-12-18T19:11:07Z",
+  "releaseNotes": "# Family Ledger 5.4.1\n\n- Manage built-in and custom categories in Settings. Choose where each category appears: Personal, Monthly groups, or Splitwise projects. Removing a category from new entries preserves old expenses and reports.\n- Splitwise has a full-height, searchable category picker, with custom category creation. Switch the spending chart between member, day, and month views.\n- Splitwise uses your app theme and has more compact balances and settlement summaries.\n- Insights shows the gross spending amount. Exported PDF monthly charts use short month names with the year on its own line.\n- App Updates refreshes the release listing and highlights available builds more clearly.\n",
+  "bugFixes": "- Fixed the Splitwise category picker closing while scrolling.\n- Existing transaction labels and amounts are preserved when categories are changed or removed.\n- Fixed missing gross expense amounts in Insights and crowded month/year labels in PDFs.\n- Updated the in-app release visibility and freshness checks.\n"
 }
