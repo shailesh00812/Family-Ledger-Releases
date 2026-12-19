@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 367,
-  "versionName": "5.4.2",
-  "apkSize": 82563255,
+  "versionCode": 369,
+  "versionName": "5.4.3",
+  "apkSize": 82628791,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/mbiU8AfV",
-  "fileName": "FamilyLedger_1226_v5.4.2_b367.apk",
-  "sha256": "19c28d13ba6c2cf988cb9fc41a87a2e73473c6aac6cc7e675e93fd46c5afe18c",
-  "releaseDate": "2026-12-19T08:23:35Z",
-  "releaseNotes": "# Family Ledger 5.4.2\n\n- Open Groups from the Your Expenses card. When a family group is active, tap its name to switch back to Your Expenses.\n- See your top spending categories on the Personal dashboard. The Family Group dashboard shows its name, member count, and a category breakdown.\n- Set or edit a monthly budget on the Personal or Family Group dashboard.\n",
-  "bugFixes": "- Group spending breakdown selections filter recent transactions.\n- The dashboard gives the full profile name more room.\n"
+  "gofileShareUrl": "https://gofile.io/d/O8Ajk0zG",
+  "fileName": "FamilyLedger_1226_v5.4.3_b369.apk",
+  "sha256": "c2603b888e1ea038db59aa33f3f6a8ba9b8bb98e336b9fa566dabc1fbef67ee9",
+  "releaseDate": "2026-12-19T10:15:30Z",
+  "releaseNotes": "# Family Ledger 5.4.3\n\n- Personal Home makes expenses prominent, shows what is left, and separates posted SIP/investments with a dedicated visibility toggle.\n- See a budget-aware month-end outlook and upcoming recurring dues on the dashboard.\n- Manage budgets and planned monthly income under Settings → Finance Management.\n- Monthly Groups have a larger spending donut and full-width category list. Selecting a category highlights it and filters recent transactions.\n- Tap Groups to open the default group. Long-press to choose a different default.\n",
+  "bugFixes": "- Removed the duplicate month selector from the dashboard and moved budget editing off Home.\n- Kept actual income and recorded transactions unchanged when setting planned income.\n- Preserved existing budgets, ledger history, and Splitwise project behavior.\n"
 }
