@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 369,
-  "versionName": "5.4.3",
-  "apkSize": 82628791,
+  "versionCode": 371,
+  "versionName": "5.4.4",
+  "apkSize": 82645175,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/O8Ajk0zG",
-  "fileName": "FamilyLedger_1226_v5.4.3_b369.apk",
-  "sha256": "c2603b888e1ea038db59aa33f3f6a8ba9b8bb98e336b9fa566dabc1fbef67ee9",
-  "releaseDate": "2026-12-19T10:15:30Z",
-  "releaseNotes": "# Family Ledger 5.4.3\n\n- Personal Home makes expenses prominent, shows what is left, and separates posted SIP/investments with a dedicated visibility toggle.\n- See a budget-aware month-end outlook and upcoming recurring dues on the dashboard.\n- Manage budgets and planned monthly income under Settings → Finance Management.\n- Monthly Groups have a larger spending donut and full-width category list. Selecting a category highlights it and filters recent transactions.\n- Tap Groups to open the default group. Long-press to choose a different default.\n",
-  "bugFixes": "- Removed the duplicate month selector from the dashboard and moved budget editing off Home.\n- Kept actual income and recorded transactions unchanged when setting planned income.\n- Preserved existing budgets, ledger history, and Splitwise project behavior.\n"
+  "gofileShareUrl": "https://gofile.io/d/X7Y8jCqy",
+  "fileName": "FamilyLedger_1226_v5.4.4_b371.apk",
+  "sha256": "2ccd976b928e5b42104ef203170e6f984789b399997dea2b3703540310d79a79",
+  "releaseDate": "2026-12-19T11:41:11Z",
+  "releaseNotes": "# Family Ledger 5.4.4\n\n- Income and Invested each have their own visibility control. Daily allowance and Left to spend stay visible unless global privacy is on.\n- Personal Home has a tighter Expenses card and matching Left to spend and Invested summary tiles.\n- In Monthly Groups, selecting a spending category filters both the payer chart and Recent Transactions. Clear the selection to show all categories again.\n",
+  "bugFixes": "- Fixed dashboard visibility controls hiding unrelated amounts.\n- Reduced extra space in the Personal and Monthly Group dashboards, with Recent Transactions still at the end.\n- Preserved stored transactions, settings, budgets, and project data.\n"
 }
