@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 371,
-  "versionName": "5.4.4",
-  "apkSize": 82645175,
+  "versionCode": 382,
+  "versionName": "5.4.6",
+  "apkSize": 82743479,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/X7Y8jCqy",
-  "fileName": "FamilyLedger_1226_v5.4.4_b371.apk",
-  "sha256": "2ccd976b928e5b42104ef203170e6f984789b399997dea2b3703540310d79a79",
-  "releaseDate": "2026-12-19T11:41:11Z",
-  "releaseNotes": "# Family Ledger 5.4.4\n\n- Income and Invested each have their own visibility control. Daily allowance and Left to spend stay visible unless global privacy is on.\n- Personal Home has a tighter Expenses card and matching Left to spend and Invested summary tiles.\n- In Monthly Groups, selecting a spending category filters both the payer chart and Recent Transactions. Clear the selection to show all categories again.\n",
-  "bugFixes": "- Fixed dashboard visibility controls hiding unrelated amounts.\n- Reduced extra space in the Personal and Monthly Group dashboards, with Recent Transactions still at the end.\n- Preserved stored transactions, settings, budgets, and project data.\n"
+  "gofileShareUrl": "https://gofile.io/d/BahyPQ5u",
+  "fileName": "FamilyLedger_1226_v5.4.6_b382.apk",
+  "sha256": "300751cbf922e8b596c3ceba31d688c45a14bb3ae70284bf1f714295449cc415",
+  "releaseDate": "2026-12-19T18:54:38Z",
+  "releaseNotes": "# Family Ledger 5.4.6\n\n- Move an eligible expense you entered in a Monthly Group directly to Personal or a Splitwise Project from Edit Transaction.\n- Review the source, destination, and amount before confirming. For a Project, also choose the payer and split.\n- Moves are limited to supported expenses and same-currency destinations.\n- Monthly Group Home has a direct Your Expenses shortcut next to the member count.\n- Archive categories for new entries without changing past transactions or reports.\n- Ledger keeps Search, Month and Type close at hand, with a single filter sheet for payer, category, payment, account and sort.\n",
+  "bugFixes": "- A move updates both ledgers together and prevents the old group entry from being restored as a duplicate.\n- Existing expenses stay put if a move cannot be completed.\n"
 }
