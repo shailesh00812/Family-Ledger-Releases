@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 382,
-  "versionName": "5.4.6",
-  "apkSize": 82743479,
+  "versionCode": 386,
+  "versionName": "5.4.7",
+  "apkSize": 82759863,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/BahyPQ5u",
-  "fileName": "FamilyLedger_1226_v5.4.6_b382.apk",
-  "sha256": "300751cbf922e8b596c3ceba31d688c45a14bb3ae70284bf1f714295449cc415",
-  "releaseDate": "2026-12-19T18:54:38Z",
-  "releaseNotes": "# Family Ledger 5.4.6\n\n- Move an eligible expense you entered in a Monthly Group directly to Personal or a Splitwise Project from Edit Transaction.\n- Review the source, destination, and amount before confirming. For a Project, also choose the payer and split.\n- Moves are limited to supported expenses and same-currency destinations.\n- Monthly Group Home has a direct Your Expenses shortcut next to the member count.\n- Archive categories for new entries without changing past transactions or reports.\n- Ledger keeps Search, Month and Type close at hand, with a single filter sheet for payer, category, payment, account and sort.\n",
-  "bugFixes": "- A move updates both ledgers together and prevents the old group entry from being restored as a duplicate.\n- Existing expenses stay put if a move cannot be completed.\n"
+  "gofileShareUrl": "https://gofile.io/d/SBZZlFi4",
+  "fileName": "FamilyLedger_1226_v5.4.7_b386.apk",
+  "sha256": "b7a78d086372b818413934767d96c41ac68955ee8ccb77dc69ea05e379dec421",
+  "releaseDate": "2026-12-19T21:45:28Z",
+  "releaseNotes": "# Family Ledger 5.4.7\n\n- Ledger brings Search and Filters together while keeping the existing controls and results.\n- Open Your Expenses directly from the Home icon in Family Group and Splitwise. The group picker and visibility controls remain separate.\n- Splitwise category rows use less space, and the Budget and Budget left cards align side by side where space allows.\n",
+  "bugFixes": "- Category Add and Save actions remain accessible with the keyboard open and on compact screens.\n- Turning off every scope archives the category for future entries without changing existing transactions or report totals.\n"
 }
