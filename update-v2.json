@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 386,
-  "versionName": "5.4.7",
+  "versionCode": 389,
+  "versionName": "5.4.8",
   "apkSize": 82759863,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/SBZZlFi4",
-  "fileName": "FamilyLedger_1226_v5.4.7_b386.apk",
-  "sha256": "b7a78d086372b818413934767d96c41ac68955ee8ccb77dc69ea05e379dec421",
-  "releaseDate": "2026-12-19T21:45:28Z",
-  "releaseNotes": "# Family Ledger 5.4.7\n\n- Ledger brings Search and Filters together while keeping the existing controls and results.\n- Open Your Expenses directly from the Home icon in Family Group and Splitwise. The group picker and visibility controls remain separate.\n- Splitwise category rows use less space, and the Budget and Budget left cards align side by side where space allows.\n",
-  "bugFixes": "- Category Add and Save actions remain accessible with the keyboard open and on compact screens.\n- Turning off every scope archives the category for future entries without changing existing transactions or report totals.\n"
+  "gofileShareUrl": "https://gofile.io/d/MkoONuC4",
+  "fileName": "FamilyLedger_1226_v5.4.8_b389.apk",
+  "sha256": "78fb69be5759fd82c4d44e17e670f9e0fcfe24d680c00eb90d2112eb339c0111",
+  "releaseDate": "2026-12-20T05:44:00Z",
+  "releaseNotes": "# Family Ledger 5.4.8\n\n- Group Ledger Activity identifies when an expense is moved to its owner’s Personal Expenses. The Personal entry remains private.\n- Category configuration keeps Add category at the top and explains that category choices are account-specific.\n",
+  "bugFixes": "- Fixed a validation error when an eligible Monthly Family Group expense is moved to Personal Expenses.\n"
 }
