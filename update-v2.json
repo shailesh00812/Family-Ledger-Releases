@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 401,
-  "versionName": "5.5.1",
-  "apkSize": 83231599,
+  "versionCode": 404,
+  "versionName": "5.5.2",
+  "apkSize": 83247979,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/C1OYEMEr",
-  "fileName": "FamilyLedger_1226_v5.5.1_b401.apk",
-  "sha256": "63e8113dad7cf2195cd023caeeac797a5ac2622645814e27e73c0e1f159eeba9",
-  "releaseDate": "2026-12-23T13:50:10Z",
-  "releaseNotes": "## 5.5.1 — Available-funds dashboard and privacy improvements\n\n- Personal budget defaults to the available funds after configured recurring income, EMI and investments. Manual budget remains optional; existing overall amounts and historical transactions are retained.\n- Review and link existing payments and recurring schedules, or mark separate entries explicitly. Provisional estimates are labelled until reviewed; no transaction is silently linked or deleted.\n- Finance privacy: per-account protection switch with native authentication before disabling, five-minute default session across navigation, relock on background and manual hide.\n- Settings profile camera badge is smaller and no longer covers the profile photo.\n- Existing seasonal themes, Family and Project workflows remain.\n\nFinance plans represent expected or recorded payments within the app, not bank transfers. Cross-device finance-plan sync and full physical-device/export privacy validation remain limitations.\n",
-  "bugFixes": "- Corrected automatic-vs-manual budget migration and avoided treating category limits as the overall personal budget.\n- Reconciled estimated prior payments without persisting guessed links, added explicit schedule review, and rounded daily allowance to the smallest currency unit.\n- Fixed repeated authentication on navigation and oversized profile camera overlay.\n- Added synthetic December finance and privacy settings regression coverage. Production delivery requires all CI build, unit, emulator and upgrade gates to pass.\n"
+  "gofileShareUrl": "https://gofile.io/d/Gh33qtmG",
+  "fileName": "FamilyLedger_1226_v5.5.2_b404.apk",
+  "sha256": "c4ad298d84da80f843f2091ab29971280bf72d986eb4f4f9c673241685d57aba",
+  "releaseDate": "2026-12-23T15:35:10Z",
+  "releaseNotes": "## 5.5.2 — Compact Personal dashboard and remote layout\n\n- Available Funds is now alongside Monthly Spending in the original dashboard hero; removed the duplicated standalone card.\n- Month-end Outlook appears before the protected Income Allocation. Personal spending uses an interactive all-category donut with category selection applied to Recent Transactions and a clear reset.\n- Added a versioned remote presentation template for supported personal dashboard card order, title, funds visibility and donut/list style, with validated offline fallback. Further supported layout adjustments do not require an APK; new native functions and financial rules still do.\n- Existing financial records, privacy authentication, Family and Project dashboards remain unchanged. Salary records should be linked to the matching configured income rather than marked separate; manual budget remains an explicit option.\n",
+  "bugFixes": "- Removed redundant Available Funds section and reordered dashboard panels.\n- Corrected category and trend selection interaction and retained main reporting period.\n- Added remote layout schema validation, monotonic versioning, offline fallback and bounded refresh.\n- No live financial data or authentication settings changed. Automated release gates must pass before delivery.\n"
 }
