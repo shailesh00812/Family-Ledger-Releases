@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 399,
-  "versionName": "5.5.0",
-  "apkSize": 83215211,
+  "versionCode": 401,
+  "versionName": "5.5.1",
+  "apkSize": 83231599,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/6iaxCKlZ",
-  "fileName": "FamilyLedger_1226_v5.5.0_b399.apk",
-  "sha256": "2c538024dabd5bace9317aad751a7b48ed44435ad1a45b2f99a7feb3691bf1f9",
-  "releaseDate": "2026-12-23T09:54:29Z",
-  "releaseNotes": "## 5.5.0 — Seasonal appearance and personal finance (phased release)\n\n- Automatic seasonal and festive appearance, personalized greetings, optional animations and pre-bundled launcher icons; respects appearance and motion settings. Offline fallback and optional remote schedule support.\n- Your Expenses: separates ordinary spending, income, fixed commitments and investments; planning balance, budget, allowance, spending breakdown/trends and protected income allocation.\n- Finance Management: effective-dated plans, multiple income and commitments, payment status, savings goals and budget configuration.\n- Compact Ledger: searchable authorized workspace selection, date presets, search and advanced filters, activity history and protected personal finance values.\n- Existing Family and Splitwise calculations and historical records are preserved by design.\n\nThis is a phased release. New finance configuration is device-local; full cross-device sync, automatic recording of new plan schedules, advanced foreclosure/account cash reconciliation, and comprehensive export privacy validation are not complete. Keep sensitive exports private. Physical-device launcher behavior, native credential behavior and performance remain to be validated. No new bank payment functionality.\n",
-  "bugFixes": "## Verified preflight and improvements\n\n- Android 5.5.0 build 395: Gradle build and unit tests passed; all 74 API 34 instrumented checks and both baseline upgrade checks passed.\n- Budget calculations distinguish spending limits from remaining funds; fixed commitment reservations and linked payments avoid duplicate deductions.\n- Category management tests now navigate offscreen lazy list elements reliably and verify add, edit and archive.\n- Launcher aliases and theme runtime were included in automated testing; native physical-device and OEM launcher verification has not been performed.\n- Protected finance configuration and rows use native authentication and automatic relocking. Full report/export privacy, cross-device finance configuration, recurring plan auto-recording and advanced reconciliation remain future work.\n- No production user data was used for testing. This phased release was approved after disclosure of the remaining work. The normal production pipeline must independently pass all release gates.\n"
+  "gofileShareUrl": "https://gofile.io/d/C1OYEMEr",
+  "fileName": "FamilyLedger_1226_v5.5.1_b401.apk",
+  "sha256": "63e8113dad7cf2195cd023caeeac797a5ac2622645814e27e73c0e1f159eeba9",
+  "releaseDate": "2026-12-23T13:50:10Z",
+  "releaseNotes": "## 5.5.1 — Available-funds dashboard and privacy improvements\n\n- Personal budget defaults to the available funds after configured recurring income, EMI and investments. Manual budget remains optional; existing overall amounts and historical transactions are retained.\n- Review and link existing payments and recurring schedules, or mark separate entries explicitly. Provisional estimates are labelled until reviewed; no transaction is silently linked or deleted.\n- Finance privacy: per-account protection switch with native authentication before disabling, five-minute default session across navigation, relock on background and manual hide.\n- Settings profile camera badge is smaller and no longer covers the profile photo.\n- Existing seasonal themes, Family and Project workflows remain.\n\nFinance plans represent expected or recorded payments within the app, not bank transfers. Cross-device finance-plan sync and full physical-device/export privacy validation remain limitations.\n",
+  "bugFixes": "- Corrected automatic-vs-manual budget migration and avoided treating category limits as the overall personal budget.\n- Reconciled estimated prior payments without persisting guessed links, added explicit schedule review, and rounded daily allowance to the smallest currency unit.\n- Fixed repeated authentication on navigation and oversized profile camera overlay.\n- Added synthetic December finance and privacy settings regression coverage. Production delivery requires all CI build, unit, emulator and upgrade gates to pass.\n"
 }
