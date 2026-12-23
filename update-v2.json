@@ -5,14 +5,14 @@
   "updateCompatible": true,
   "packageId": "com.example",
   "minSdk": 24,
-  "versionCode": 404,
-  "versionName": "5.5.2",
-  "apkSize": 83247979,
+  "versionCode": 406,
+  "versionName": "5.5.3",
+  "apkSize": 83247983,
   "apkUrl": "",
-  "gofileShareUrl": "https://gofile.io/d/Gh33qtmG",
-  "fileName": "FamilyLedger_1226_v5.5.2_b404.apk",
-  "sha256": "c4ad298d84da80f843f2091ab29971280bf72d986eb4f4f9c673241685d57aba",
-  "releaseDate": "2026-12-23T15:35:10Z",
-  "releaseNotes": "## 5.5.2 — Compact Personal dashboard and remote layout\n\n- Available Funds is now alongside Monthly Spending in the original dashboard hero; removed the duplicated standalone card.\n- Month-end Outlook appears before the protected Income Allocation. Personal spending uses an interactive all-category donut with category selection applied to Recent Transactions and a clear reset.\n- Added a versioned remote presentation template for supported personal dashboard card order, title, funds visibility and donut/list style, with validated offline fallback. Further supported layout adjustments do not require an APK; new native functions and financial rules still do.\n- Existing financial records, privacy authentication, Family and Project dashboards remain unchanged. Salary records should be linked to the matching configured income rather than marked separate; manual budget remains an explicit option.\n",
-  "bugFixes": "- Removed redundant Available Funds section and reordered dashboard panels.\n- Corrected category and trend selection interaction and retained main reporting period.\n- Added remote layout schema validation, monotonic versioning, offline fallback and bounded refresh.\n- No live financial data or authentication settings changed. Automated release gates must pass before delivery.\n"
+  "gofileShareUrl": "https://gofile.io/d/MNk6fJLw",
+  "fileName": "FamilyLedger_1226_v5.5.3_b406.apk",
+  "sha256": "2c5e9636d183b65f22a39ea60c563cc7616bd201d76b95fe25bd5bf519495492",
+  "releaseDate": "2026-12-23T17:35:47Z",
+  "releaseNotes": "## 5.5.3 — Visible seasonal and festive dashboard effects\n\n- The Personal, Monthly Family and Splitwise project hero cards now display native theme-specific ornaments, glows and lightweight animated particles, including snowfall, rain, petals, leaves, fireworks and festival motifs. The original UI and financial colors are preserved.\n- New independent Dashboard festive effects setting; animations, personalized greetings and dynamic launcher icons remain separately configurable. All 28 existing seasonal/festival launcher aliases retain the Family Ledger logo and their own decorative assets.\n- Respect device motion and battery saver settings; static artwork remains when motion is disabled. No additional network or finance changes.\n- Visual reference is the approved appearance concepts; the actual native vector effects are lightweight rather than full photographic illustrations.\n",
+  "bugFixes": "- Fixed hero cards showing only a tiny festival edge rather than the active seasonal decoration.\n- Added bounded drawing-only motion and independent persisted hero-appearance preference; keep existing launch/expiry scheduling.\n- Added all-theme rendering and privacy-safe content checks, motion gating and launcher icon pixel comparison tests.\n- Finance, authentication, account sync and previous layout configuration unchanged.\n"
 }
