@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "showAvailableFunds": true,
+  "detailsOrder": [
+    "BUDGET",
+    "OUTLOOK",
+    "ALLOCATION"
+  ],
+  "chartStyle": "DONUT",
+  "spendingTitle": "Where it went"
+}
